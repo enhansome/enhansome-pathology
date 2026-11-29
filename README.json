@@ -305,11 +305,11 @@
                 "id": 356356336,
                 "language": "Jupyter Notebook",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-25T17:26:19Z",
+                "last_commit": "2026-11-29T15:54:21Z",
                 "open_issues": 170,
                 "owner": "rapidsai",
                 "repo": "cucim",
-                "stars": 476,
+                "stars": 477,
                 "topics": [
                   "computer-vision",
                   "cuda",
@@ -776,7 +776,7 @@
                 "open_issues": 50,
                 "owner": "mahmoodlab",
                 "repo": "CLAM",
-                "stars": 1779,
+                "stars": 1780,
                 "topics": [
                   "bioimage-informatics",
                   "camelyon16",
@@ -1696,7 +1696,7 @@
                 "open_issues": 26,
                 "owner": "mahmoodlab",
                 "repo": "HIPT",
-                "stars": 622,
+                "stars": 623,
                 "topics": [
                   "computational-pathology",
                   "cvpr",
@@ -2112,7 +2112,7 @@
                 "open_issues": 7,
                 "owner": "basveeling",
                 "repo": "pcam",
-                "stars": 533,
+                "stars": 534,
                 "topics": [
                   "benchmark",
                   "dataset",
@@ -2139,7 +2139,7 @@
                 "open_issues": 27,
                 "owner": "mahmoodlab",
                 "repo": "HEST",
-                "stars": 453,
+                "stars": 454,
                 "topics": [
                   "computational-pathology",
                   "histology",
@@ -2539,7 +2539,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T16:48:56.895Z",
+    "last_updated": "2026-11-29T16:54:32.130Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome List of Digital and Computational Pathology Resources",

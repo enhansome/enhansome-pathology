@@ -17,11 +17,11 @@
                 "id": 267705904,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T11:14:32Z",
-                "open_issues": 15,
+                "last_commit": "2026-11-30T19:41:34Z",
+                "open_issues": 16,
                 "owner": "TissueImageAnalytics",
                 "repo": "tiatoolbox",
-                "stars": 568,
+                "stars": 570,
                 "topics": [
                   "cell-classification",
                   "cell-segmentation",
@@ -107,7 +107,7 @@
                 "open_issues": 13,
                 "owner": "instanseg",
                 "repo": "instanseg",
-                "stars": 254,
+                "stars": 255,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:10:58.418Z"
@@ -305,7 +305,7 @@
                 "id": 356356336,
                 "language": "Jupyter Notebook",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-29T15:54:21Z",
+                "last_commit": "2026-11-30T15:28:14Z",
                 "open_issues": 170,
                 "owner": "rapidsai",
                 "repo": "cucim",
@@ -339,8 +339,8 @@
                 "id": 2510503,
                 "language": "Java",
                 "license": "GPL-2.0",
-                "last_commit": "2026-11-20T14:39:18Z",
-                "open_issues": 167,
+                "last_commit": "2026-11-30T17:27:43Z",
+                "open_issues": 168,
                 "owner": "ome",
                 "repo": "bioformats",
                 "stars": 436,
@@ -498,7 +498,7 @@
                 "open_issues": 22,
                 "owner": "mahmoodlab",
                 "repo": "TRIDENT",
-                "stars": 666,
+                "stars": 667,
                 "topics": [
                   "deep-learning",
                   "foundation-model",
@@ -776,7 +776,7 @@
                 "open_issues": 50,
                 "owner": "mahmoodlab",
                 "repo": "CLAM",
-                "stars": 1780,
+                "stars": 1779,
                 "topics": [
                   "bioimage-informatics",
                   "camelyon16",
@@ -862,7 +862,7 @@
                 "open_issues": 26,
                 "owner": "szc19990412",
                 "repo": "TransMIL",
-                "stars": 496,
+                "stars": 497,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:10:58.418Z"
@@ -1167,7 +1167,7 @@
                 "open_issues": 1,
                 "owner": "mahmoodlab",
                 "repo": "MMP",
-                "stars": 125,
+                "stars": 126,
                 "topics": [
                   "multimodal",
                   "optimal-transport",
@@ -1636,7 +1636,7 @@
                 "open_issues": 32,
                 "owner": "mahmoodlab",
                 "repo": "UNI",
-                "stars": 800,
+                "stars": 801,
                 "topics": [
                   "computational-pathology",
                   "digital-pathology",
@@ -1732,7 +1732,7 @@
                 "open_issues": 16,
                 "owner": "mahmoodlab",
                 "repo": "CONCH",
-                "stars": 542,
+                "stars": 543,
                 "topics": [
                   "bioimage-analysis",
                   "bioimage-informatics",
@@ -1769,7 +1769,7 @@
                 "open_issues": 6,
                 "owner": "mahmoodlab",
                 "repo": "TITAN",
-                "stars": 380,
+                "stars": 381,
                 "topics": [
                   "computational-pathology",
                   "histopathology",
@@ -2039,7 +2039,7 @@
                 "id": 231127262,
                 "language": "JavaScript",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-24T22:10:57Z",
+                "last_commit": "2026-11-30T13:27:48Z",
                 "open_issues": 47,
                 "owner": "DigitalSlideArchive",
                 "repo": "HistomicsUI",
@@ -2539,7 +2539,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T16:54:32.130Z",
+    "last_updated": "2026-11-30T21:19:28.781Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome List of Digital and Computational Pathology Resources",
